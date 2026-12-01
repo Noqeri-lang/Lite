@@ -1,6 +1,10 @@
-# noqeri-sqlite
+# Lite ()
 
-Part of the Noqeri project ecosystem.
+**SQLite bindings.**
+
+## Overview
+
+Lite provides Noqeri bindings and interfaces for working with SQLite databases.
 
 ## License
 
