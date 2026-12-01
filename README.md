@@ -1,4 +1,4 @@
-# Lite ()
+# Lite (noqeri-sqlite)
 
 **SQLite bindings.**
 
